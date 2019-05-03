@@ -1,4 +1,4 @@
-# Declaring Variables:
+## Declaring Variables:
 **Var**
 - Mutable variable
 - Value set when assigned
